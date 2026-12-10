@@ -1,0 +1,13 @@
+student_id,name,age,gender,stream,math_score,reading_score,writing_score,completed_course
+S001,Asha,20,Female,Science,78.0,82.0,85.0,Yes
+S002,Ravi,21,Male,Commerce,65.0,70.0,68.0,No
+S003,Meera,19,Female,Science,92.0,95.0,91.0,Yes
+S004,Arjun,22,Male,Arts,55.0,60.0,58.0,No
+S005,Neha,20,Female,Commerce,81.0,79.0,84.0,Yes
+S006,Kabir,23,Male,Science,,72.0,75.0,No
+S007,Isha,21,Female,Arts,88.0,,90.0,Yes
+S008,Dev,20,Male,Commerce,69.0,74.0,,No
+S009,Tara,19,Female,Science,95.0,93.0,96.0,Yes
+S010,Mohan,22,Male,Arts,60.0,64.0,62.0,No
+S011,Zoya,21,Female,Commerce,77.0,80.0,79.0,Yes
+S012,Neil,20,Male,Science,72.0,76.0,73.0,No
